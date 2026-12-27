@@ -1,0 +1,112 @@
+{
+  "patterns": [
+    {
+      "startdir": "EAST",
+      "signature": "waa",
+      "id": "hexkinetics:direction/const"
+    },
+    {
+      "startdir": "NORTH_WEST",
+      "signature": "aqadwawaw",
+      "id": "hexkinetics:visibility/const"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "daad",
+      "id": "hexkinetics:is_gravity/const"
+    },
+    {
+      "startdir": "WEST",
+      "signature": "awaqawa",
+      "id": "hexkinetics:hadamard/const"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "weqaqded",
+      "id": "hexkinetics:pixel/raycast"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "qqdeewee",
+      "id": "hexkinetics:get_vehicle/const"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "qqdeeaedeaee",
+      "id": "hexkinetics:get_rider/const"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aadedade",
+      "id": "hexkinetics:get_shooter/const"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "aadeeaa",
+      "id": "hexkinetics:round/const"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "qqqqqdqqqqq",
+      "id": "hexkinetics:reflection/const"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "qqqqqeddedq",
+      "id": "hexkinetics:get_vec/const"
+    },
+    {
+      "startdir": "WEST",
+      "signature": "qaqeeqaq",
+      "id": "hexkinetics:get_vec_from/const"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "qqqadeeed",
+      "id": "hexkinetics:rotate/spell"
+    },
+    {
+      "startdir": "WEST",
+      "signature": "eeedaqqqa",
+      "id": "hexkinetics:rotate_two/spell"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "qqqqqaqqqwadeeed",
+      "id": "hexkinetics:rotate_block/spell"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "adaadaqedaddad",
+      "id": "hexkinetics:swap/spell"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "edqdewqaeaq",
+      "id": "hexkinetics:lesser_teleport/spell"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "weeeweede",
+      "id": "hexkinetics:projectile/spell"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "wwqqqwadaadawqqqww",
+      "id": "hexkinetics:zero_g/spell",
+      "is_per_world": true
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "wqeqaaeeeweeeaaqeqqaaq",
+      "id": "hexkinetics:fast/spell",
+      "is_per_world": true
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "eeqeeqeeeqeeqdeeqeqqwqqqeeqeqqwqq",
+      "id": "hexkinetics:move_block/spell",
+      "is_per_world": true
+    }
+  ]
+}

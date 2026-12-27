@@ -1,0 +1,274 @@
+{
+  "patterns": [
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "dqqqqq",
+      "id": "hexgloop:read_orchard"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "dqqqqqdeeeqdqeee",
+      "id": "hexgloop:read_orchard_list"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "aqawqadaqdeeweweweew",
+      "id": "hexgloop:in_overworld"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "eaqawqadaqdeewewewe",
+      "id": "hexgloop:in_nether"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "ddeaqq",
+      "id": "hexgloop:opnop_useless"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "wawaw",
+      "id": "hexgloop:check_ambit"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "dweaqqw",
+      "id": "hexgloop:catchy_eval"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "dweaqqqqa",
+      "id": "hexgloop:reveal_mishap"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qed",
+      "id": "hexgloop:assert"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qewdweeddw",
+      "id": "hexgloop:gloopimind_upload"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qedadewdde",
+      "id": "hexgloop:gloopimind_download"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "deeeedwwdwdw",
+      "id": "hexgloop:bind_mirror"
+    },
+    {
+      "startdir": "NORTH_WEST",
+      "signature": "aqqqqawwawaw",
+      "id": "hexgloop:temp_bind_mirror"
+    },
+    {
+      "startdir": "WEST",
+      "signature": "dwewdwe",
+      "id": "hexgloop:set_hotbar_slot"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "qwawqwa",
+      "id": "hexgloop:get_hotbar_slot"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "qwawqwadawqwa",
+      "id": "hexgloop:swap_hotbar_slot"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "wawqwaqewdwwdade",
+      "id": "hexgloop:torty_transfer"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "awewdqdwewaaw",
+      "id": "hexgloop:torty_count"
+    },
+    {
+      "startdir": "NORTH_WEST",
+      "signature": "ewdqdwewaqae",
+      "id": "hexgloop:torty_max_count"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "qaeaqeaq",
+      "id": "hexgloop:torty_inv_sizes"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aqqqqqeqadaqw",
+      "id": "hexgloop:gloopifact_read"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "deeeeeqqadaqw",
+      "id": "hexgloop:gloopifact_write"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "wwqadaqwwaqqqqq",
+      "id": "hexgloop:gloopifact_check_read"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "wwqadaqwwdeeeee",
+      "id": "hexgloop:gloopifact_check_write"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "wwedwewdweqawqwqwqwqwqw",
+      "id": "hexgloop:set_label"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "eeewdw",
+      "id": "hexgloop:conjure_tasty_treat"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqqaqqqqq",
+      "id": "hexgloop:get_item_bound_caster"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqqaqqqqqead",
+      "id": "hexgloop:compare_item_bound_caster"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqqwawqwqwqwqwqw",
+      "id": "hexgloop:cooler_get_item_bound_caster"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqqwawqwqwqwqwqwead",
+      "id": "hexgloop:cooler_compare_item_bound_caster"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "awwqaq",
+      "id": "hexgloop:truename_agree_eula"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "wawwedewwqqq",
+      "id": "hexgloop:craft/potion"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "wwaadaqwaweqqwaweewawqwwwwadeeeeeqww",
+      "id": "hexgloop:craft/gloopifact"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waqqqqqwqawqedeqwaq",
+      "id": "hexgloop:craft/inventorty"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waqqqqqwwwaqwwwwaq",
+      "id": "hexgloop:craft/hex_blade"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "ddwwdwwdd",
+      "id": "hexgloop:read_comparator"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "aawwawwaa",
+      "id": "hexgloop:read_redstone"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qqadd",
+      "id": "hexgloop:conjure_redstone"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "waaqqqqqe",
+      "id": "hexgloop:read_pendant"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "wadeeeeeq",
+      "id": "hexgloop:write_pendant"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "waaqqqqqee",
+      "id": "hexgloop:check_read_pendant"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "wadeeeeeqe",
+      "id": "hexgloop:check_write_pendant"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqqqqqeawqwqwqwqwqw",
+      "id": "hexgloop:read_ring"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "deeeeeqdwewewewewew",
+      "id": "hexgloop:write_ring"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqqweeeeewqq",
+      "id": "hexgloop:read_left_ring"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "deewqqqqqwee",
+      "id": "hexgloop:write_left_ring"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqqqqqweeeee",
+      "id": "hexgloop:read_right_ring"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "deeeeewqqqqq",
+      "id": "hexgloop:write_right_ring"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqqqqqeawqwqwqwqwqwe",
+      "id": "hexgloop:check_read_ring"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "deeeeeqdwewewewewewq",
+      "id": "hexgloop:check_write_ring"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "wwwdwwwdwqqaqwedeewawwwawww",
+      "id": "hexgloop:clear_truename"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qwaeawqaqded",
+      "id": "hexgloop:torty_get_type"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "dweaqqqqd",
+      "id": "hexgloop:stringify_mishap"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waeaeaeawa",
+      "id": "hexgloop:torty_inv_names"
+    }
+  ]
+}

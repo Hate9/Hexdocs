@@ -1,0 +1,132 @@
+# The Hex Casting mods in May's Magic Modpack, pinned to the exact files the pack ships.
+# scripts/fetch_jars.py downloads the jars; scripts/extract_patterns.py reads the sources.
+
+[pack]
+name = "May's Magic Modpack"
+url = "https://modrinth.com/modpack/mays-magic-modpack"
+version = "3.6"
+minecraft = "1.19.2"
+
+[[mod]]
+modid = "hexcasting"
+name = "Hex Casting"
+version = "0.10.3"
+jar = "hexcasting-fabric-1.19.2-0.10.3.jar"
+url = "https://cdn.modrinth.com/data/nTW3yKrm/versions/IbghSN93/hexcasting-fabric-1.19.2-0.10.3.jar"
+sha512 = "10d265ad3b20f35c2adc6cb4744fb12d931c2358caa743d53d2e2fb84b325f98562e47ba884451aabd01bf449301ff17ff56d576e754648a10ee5a49ec722d52"
+
+[[mod]]
+modid = "hexal"
+name = "Hexal"
+version = "0.2.18"
+jar = "hexal-fabric-1.19.2-0.2.18.jar"
+url = "https://cdn.modrinth.com/data/aBVJ6Q36/versions/NgdFPhMz/hexal-fabric-1.19.2-0.2.18.jar"
+sha512 = "2a28137a97441d094ba2919a80bb1f900226cd30a35e043a98c94c472b0337e310c22f48795a0229c05296e543084ff630a5784f1df643a6ef55448ff17e8e71"
+book = "hexal:hexalbook"
+source = "https://github.com/FallingColors/Hexal"
+ref = "0.2.18"
+registries = [
+    "Common/src/main/java/ram/talia/hexal/common/casting/Patterns.kt",
+    "Fabric/src/main/java/ram/talia/hexal/fabric/FabricHexalInitializer.kt",
+]
+
+[[mod]]
+modid = "moreiotas"
+name = "MoreIotas"
+version = "0.0.3"
+jar = "moreiotas-fabric-1.19.2-0.0.3.jar"
+url = "https://cdn.modrinth.com/data/Jmt7p37B/versions/i1tGLj9W/moreiotas-fabric-1.19.2-0.0.3.jar"
+sha512 = "82fef5d72749dadc218630b8a8e291a2d4b1c33cb684d1c36c980988c4449554a950d608f4a7dc7d7f4bcfb15103dc79f955a8bea6774b18354d2358ad2b878a"
+book = "moreiotas:moreiotasbook"
+source = "https://github.com/Talia-12/MoreIotas"
+ref = "0.0.3"
+registries = [
+    "Common/src/main/java/ram/talia/moreiotas/common/casting/Patterns.kt",
+]
+
+[[mod]]
+modid = "hexgloop"
+name = "Hex Gloop"
+version = "0.1.1"
+jar = "hexgloop-1.19.2-0.1.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/ryfyOhoP/versions/BkYDC1pd/hexgloop-1.19.2-0.1.1-fabric.jar"
+sha512 = "fa2112e6733d299d6b4e34929428db50e3ad7728222bef2ee1a767597d94c194ecb714ca33226cb6ed6beb737f14a059a3d4e4cf0415eeaeef621e6e073a93a4"
+book = "hexgloop:hexgloopbook"
+source = "https://github.com/SamsTheNerd/HexGloop"
+ref = "v.0.1.1"
+registries = [
+    "common/src/main/java/com/samsthenerd/hexgloop/casting/HexGloopRegisterPatterns.java",
+]
+
+[[mod]]
+modid = "hexkinetics"
+name = "HexKinetics"
+version = "0.7.2"
+jar = "hexkinetics-fabric-1.19.2-0.7.2.jar"
+url = "https://cdn.modrinth.com/data/8FVr3ohp/versions/XpOc6KTa/hexkinetics-fabric-1.19.2-0.7.2.jar"
+sha512 = "daf87a091df41f8296b1370fccaf20739458e9fb706ca639e9b9931c7d701f8ddcf67dff2429414d64e210ca5dd9c87386e820cae912c8c6da533d6ff6cdf9c6"
+book = "hexkinetics:hexkineticsbook"
+source = "https://github.com/Sonunte/HexKinetics"
+# the 0.7.2 jar was built after the 0.7.2 tag; the 0.7.3 tag (still modVersion=0.7.2) matches it
+ref = "0.7.3"
+registries = [
+    "Common/src/main/java/net/sonunte/hexkinetics/common/casting/Patterns.kt",
+]
+
+[[mod]]
+modid = "hexlink"
+name = "Hexlink"
+version = "2.2.4"
+jar = "hexlink-2.2.4.jar"
+url = "https://cdn.modrinth.com/data/1xOBKCjv/versions/eOnUv8CT/hexlink-2.2.4.jar"
+sha512 = "f95d9e5eb1a31d0008f6656eed9e06eca348823db72bc9592ded8175e01f12f7364fb57f63a33ed1844a5c492f988f4f128b4826682061127c2127c1709f1f78"
+book = "hexlink:hexlinkbook"
+source = "https://github.com/Jempasam/Hexlink"
+ref = "2.2.4"
+registries = [
+    "src/main/kotlin/jempasam/hexlink/HexlinkPatterns.kt",
+]
+
+[[mod]]
+modid = "hextweaks"
+name = "HexTweaks"
+version = "3.2.3"
+jar = "hextweaks-3.2.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/pim6pG9O/versions/vRGtikRV/hextweaks-3.2.3-fabric.jar"
+sha512 = "8de658eba5c1297ac046e057c45bb2734a04a3182a6ef719d2f711e08b615f8f5f20853f62eae6d37a8733401d126017df6a42f4a9b9b4b50a3d05fb5a0d4ca4"
+book = "hextweaks:thetweakedbook"
+source = "https://github.com/walksanatora/HexTweaks"
+ref = "v3.2.3"
+registries = [
+    "common/src/main/java/net/walksanator/hextweaks/patterns/PatternRegister.java",
+]
+
+[[mod]]
+modid = "mediaworks"
+name = "Mediaworks"
+version = "1.0.4"
+jar = "mediaworks-fabric-1.19.2-1.0.4.jar"
+url = "https://cdn.modrinth.com/data/2kZJcMa9/versions/DtwyjCrg/mediaworks-fabric-1.19.2-1.0.4.jar"
+sha512 = "e165eb43b06e4cdfffb2a73981cf99be203b4d2ecd2f65157bcb2d8ed19fedc93718f73871dcbbc28c1ea3b620d06c0b23bf5f01f8ce44fad5e82ac9b8c6c584"
+book = "mediaworks:mediaworksbook"
+source = "https://github.com/artynova/mediaworks"
+# the commit that set modVersion=1.0.4; the repo has no tag for it
+ref = "9b5a7f0dcd680e6aa79f5b1a34373964008df9e6"
+registries = [
+    "common/src/main/java/io/github/artynova/mediaworks/casting/pattern/MediaworksPatterns.java",
+]
+
+[[mod]]
+modid = "hexbound"
+name = "Hexbound"
+version = "0.1.2"
+jar = "hexbound-0.1.2+1.19.2.jar"
+url = "https://cdn.modrinth.com/data/PHgo4bVw/versions/nCDVfky6/hexbound-0.1.2%2B1.19.2.jar"
+sha512 = "f484245ba15576d13043db443e243440af873401ba59a2b0b73de9455f2bc5205ff6e09e5dbaae929eff1b40e43d94849643e9b88773457814275fab5805f7b8"
+book = "hexbound:hexboundbook"
+source = "https://github.com/object-Object/hexbound"
+# the original repository is gone; this fork's patterns match the 0.1.2 jar
+ref = "v0.1.4+1.19.2"
+registries = [
+    "src/main/kotlin/gay/object/hexbound/init/HexboundPatterns.kt",
+]

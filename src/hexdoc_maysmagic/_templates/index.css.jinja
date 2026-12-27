@@ -1,0 +1,50 @@
+{% include "hexcasting:index.css.jinja" %}
+
+/* badge naming the addon an entry comes from */
+.mod-badge {
+  display: inline-block;
+  margin-left: 0.6em;
+  padding: 0.15em 0.6em;
+  border-radius: 1em;
+  border: 1px solid currentColor;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+  white-space: nowrap;
+  color: #6b5a8e;
+}
+.pack-mods {
+  list-style: none;
+  padding: 0;
+  margin: 0.5em 0 1em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.5em;
+  font-size: 15px;
+}
+.pack-mods .mod-badge {
+  margin-left: 0;
+  margin-right: 0.3em;
+}
+.mod-hexal { color: #a8552f; }
+.mod-moreiotas { color: #2f7d6b; }
+.mod-hexgloop { color: #2a7fa8; }
+.mod-hexkinetics { color: #8a6d1c; }
+.mod-hexlink { color: #b0447a; }
+.mod-hextweaks { color: #5a6fc0; }
+.mod-mediaworks { color: #3f8f3f; }
+.mod-hexbound { color: #9a4fc0; }
+
+@media (prefers-color-scheme: dark) {
+  .mod-badge { color: #b9a8dc; }
+  .mod-hexal { color: #e89a76; }
+  .mod-moreiotas { color: #6fcdb8; }
+  .mod-hexgloop { color: #6fc3ea; }
+  .mod-hexkinetics { color: #d9bb5e; }
+  .mod-hexlink { color: #ee8fbc; }
+  .mod-hextweaks { color: #9fb0f5; }
+  .mod-mediaworks { color: #86d486; }
+  .mod-hexbound { color: #cf97ee; }
+}

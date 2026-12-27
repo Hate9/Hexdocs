@@ -1,0 +1,18 @@
+{% import "macros/formatting.html.jinja" as fmt with context -%}
+{% import "macros/textures.html.jinja" as texture_macros with context -%}
+
+{# same as hexdoc's entry template, plus a badge naming the addon the entry comes from #}
+{% set addon = pack_addons.get(entry.id.namespace) -%}
+<div id="{{ entry.id.path }}" class="entry">
+  {% call fmt.maybe_spoilered(entry) %}
+    <h3 class="entry-title page-header">
+      {{ texture_macros.render_icon(entry.icon) }}
+      {{- entry.name ~ fmt.jump_to_top() ~ fmt.permalink(entry.id.path) -}}
+      {% if addon %}<span class="mod-badge mod-{{ addon.modid }}">{{ addon.name }}</span>{% endif %}
+    </h3>
+
+    {% for page in entry.preprocess_pages() +%}
+      {% include page.template~".html.jinja" %}
+    {% endfor %}
+  {% endcall %}
+</div>

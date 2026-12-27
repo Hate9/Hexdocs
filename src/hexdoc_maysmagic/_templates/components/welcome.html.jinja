@@ -1,0 +1,18 @@
+{% extends "hexdoc:components/welcome.html.jinja" %}
+
+{% block content %}
+  <h1>{{ _("hexdoc.maysmagic.welcome.header") }}</h1>
+  <p>
+    {{ _("hexdoc.maysmagic.welcome.versions").format(pack.pack.name, pack.pack.version, pack.pack.minecraft) }}
+  </p>
+  <ul class="pack-mods">
+    {% for mod in pack.mod %}
+      <li>
+        {% if mod.source is defined %}<span class="mod-badge mod-{{ mod.modid }}">{{ mod.name }}</span>{% else %}{{ mod.name }}{% endif %}
+        {{ mod.version }}
+      </li>
+    {% endfor %}
+  </ul>
+  <p>{{ _("hexdoc.maysmagic.welcome.badges") }}</p>
+  {{ fmt.styled(_f("hexdoc.welcome.spoilers")) }}
+{% endblock content %}
