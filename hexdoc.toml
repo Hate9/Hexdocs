@@ -1,0 +1,102 @@
+#:schema https://hexdoc.hexxy.media/schema/core/Properties.json
+
+modid = "maysmagic"
+book = "hexcasting:thehexbook"
+
+# every addon in 1.19.2 ships its entries as a Patchouli extension book
+extra_books = [
+    "hexal:hexalbook",
+    "moreiotas:moreiotasbook",
+    "hexgloop:hexgloopbook",
+    "hexkinetics:hexkineticsbook",
+    "hexlink:hexlinkbook",
+    "hextweaks:thetweakedbook",
+    "mediaworks:mediaworksbook",
+    "hexbound:hexboundbook",
+]
+
+resource_dirs = [  # top takes priority
+    "resources",
+
+    # resources unpacked from the addon jars the pack ships (scripts/import_jars.py)
+    "mods/hexal",
+    "mods/moreiotas",
+    "mods/hexgloop",
+    "mods/hexkinetics",
+    "mods/hexlink",
+    "mods/hextweaks",
+    "mods/mediaworks",
+    "mods/hexbound",
+
+    # Hex Casting itself, rendered as part of this book instead of linked to
+    { modid="hexcasting", external=false },
+
+    # pattern signatures for the addons (see scripts/extract_patterns.py)
+    { modid="hexal" },
+    { modid="moreiotas" },
+    { modid="hexgloop" },
+    { modid="hexkinetics" },
+    { modid="hexlink" },
+    { modid="hextweaks" },
+    { modid="mediaworks" },
+    { modid="hexbound" },
+
+    { modid="minecraft" },
+    { modid="hexdoc" },
+]
+export_dir = "src/hexdoc_maysmagic/_export/generated"
+
+# Patchouli shows or hides some entries and pages depending on which mods are installed.
+# These mirror what a player sees in-game with this pack's mod list.
+[flags]
+"mod:hexal" = true
+"mod:moreiotas" = true
+"mod:pehkui" = true
+"mod:fabric-api" = true
+"hexcasting:any_interop" = true
+# the pack ships Gravity API (mod id gravity_api), which Hex Casting 0.10.3 doesn't detect
+"mod:gravitychanger" = false
+"mod:supplementaries" = false
+"mediaworks:any_container_interop" = false
+
+# links in the addon books that point at entries which don't exist under that id
+[link_overrides]
+"hexcasting:greatwork/spellcircle" = "greatwork/spellcircles"
+"hexcasting:greatwork/impetuses" = "greatwork/impetus"
+"hexbound:casting/influences" = "casting/influences"
+"hexal:hexal.entry.motes" = "hexal:patterns/spells/motes"
+"hexal:patterns/spells/gates#hexal:gate/mark" = "hexal:patterns/great_spells/gates#hexal:gate/mark"
+
+[template]
+icon = "resources/icon.png"
+include = [
+    "maysmagic",
+    "hexcasting",
+    "hexdoc",
+]
+
+[template.args]
+mod_name = "May's Magic Modpack"
+author = "hate9"
+show_landing_text = true
+is_bleeding_edge = false
+
+[textures]
+strict = false
+# items whose models hexdoc can't turn into an icon (EMI tag icons, entity-rendered blocks)
+missing = [
+    "emi:*",
+    "minecraft:chest",
+    "minecraft:shield",
+    "hexgloop:fake_spellbook_for_rei",
+    # only referenced by pages that the flags below hide
+    "supplementaries:*",
+]
+
+# HexTweaks uses this id as an entry icon, but there is no such item
+[textures.override."minecraft:water_bottle"]
+texture = "minecraft:textures/item/potion.png"
+
+[extra.hexcasting]
+# patterns come from plugin metadata, not from source files in this repo
+pattern_stubs = []

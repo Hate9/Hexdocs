@@ -1,0 +1,91 @@
+{
+  "patterns": [
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "qqaw",
+      "id": "hextweaks:page/right"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "eedw",
+      "id": "hextweaks:page/left"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "weed",
+      "id": "hextweaks:nausea"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaq",
+      "id": "hextweaks:dict/new"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqeqdweeew",
+      "id": "hextweaks:dict/from"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqdwqqqwae",
+      "id": "hextweaks:dict/break"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqdwqqqwq",
+      "id": "hextweaks:dict/break/single"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqedadad",
+      "id": "hextweaks:dict/thoths"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqeewaqaeaq",
+      "id": "hextweaks:dict/size"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqdqedqde",
+      "id": "hextweaks:dict/set"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqdadeeed",
+      "id": "hextweaks:dict/get"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqwaqeqdd",
+      "id": "hextweaks:dict/remove"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "wdwaw",
+      "id": "hextweaks:itter"
+    },
+    {
+      "startdir": "WEST",
+      "signature": "wqqewawqwqedawdweewaeqwawdaqwdewawdadwawqwawdadwaw",
+      "id": "hextweaks:craft/grandscroll",
+      "is_per_world": true
+    },
+    {
+      "startdir": "WEST",
+      "signature": "dewdeqwwedaqedwadweqewwd",
+      "id": "hextweaks:suicide",
+      "is_per_world": true
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qaqqqqwwawwqqeaddwwddas",
+      "id": "hextweaks:grand/reroll"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "qeqwqwqwqwqeqaeqeaqeqaeqaqdededwaqdedsde",
+      "id": "hextweaks:grand/massbrainsweep"
+    }
+  ]
+}

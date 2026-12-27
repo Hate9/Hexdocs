@@ -1,0 +1,154 @@
+{
+  "patterns": [
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "awdwa",
+      "id": "moreiotas:string/empty"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "awdwaaww",
+      "id": "moreiotas:string/space"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "qa",
+      "id": "moreiotas:string/comma"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waawaw",
+      "id": "moreiotas:string/newline"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "awqwawqe",
+      "id": "moreiotas:string/block"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waqa",
+      "id": "moreiotas:string/chat/caster"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "wded",
+      "id": "moreiotas:string/chat/all"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "qwaqa",
+      "id": "moreiotas:string/chat/prefix/set"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "ewded",
+      "id": "moreiotas:string/chat/prefix/get"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "wawqwawaw",
+      "id": "moreiotas:string/iota"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "waawaqwawqq",
+      "id": "moreiotas:string/add"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqwaqa",
+      "id": "moreiotas:string/split"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqwaq",
+      "id": "moreiotas:string/parse"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waqwwaqa",
+      "id": "moreiotas:string/find"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqwwaqwaad",
+      "id": "moreiotas:string/sub"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waqaeaq",
+      "id": "moreiotas:string/len"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "awwaeawwaadwa",
+      "id": "moreiotas:matrix/make"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "dwwdqdwwddawd",
+      "id": "moreiotas:matrix/unmake"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "awwaeawwaqw",
+      "id": "moreiotas:matrix/identity"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "awwaeawwa",
+      "id": "moreiotas:matrix/zero"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "awwaeawwawawddw",
+      "id": "moreiotas:matrix/rotation"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "waawawaeawwaea",
+      "id": "moreiotas:matrix/add"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "waqawawwaeaww",
+      "id": "moreiotas:matrix/mul"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "wwaeawwaede",
+      "id": "moreiotas:matrix/transpose"
+    },
+    {
+      "startdir": "WEST",
+      "signature": "wwdqdwwdqaq",
+      "id": "moreiotas:matrix/inverse"
+    },
+    {
+      "startdir": "WEST",
+      "signature": "aeawwaeawaw",
+      "id": "moreiotas:matrix/determinant"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "awwaeawwawawdedwa",
+      "id": "moreiotas:matrix/concat/vert"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "dwwdqdwwdwdwaqawd",
+      "id": "moreiotas:matrix/concat/hori"
+    },
+    {
+      "startdir": "SOUTH_EAST",
+      "signature": "awdedwawawwaeawwa",
+      "id": "moreiotas:matrix/split/vert"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "dwaqawdwdwwdqdwwd",
+      "id": "moreiotas:matrix/split/hori"
+    }
+  ]
+}

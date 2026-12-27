@@ -1,0 +1,24 @@
+{
+  hexdoc: {
+    maysmagic: {
+      title: "May's Magic Hex Book",
+      description: "The Hex Book with every Hex Casting addon in May's Magic Modpack, all in one place.",
+      welcome: {
+        header: "The Hex Book, with every addon in the pack.",
+        versions: "This is the notebook you get in {} {} (Minecraft {}), built from the exact mod files the pack ships:",
+        badges: "Entries added by an addon carry that addon's badge. Everything else is base Hex Casting.",
+      },
+    },
+  },
+
+  // names the addon books reference but no jar in the pack translates
+  "item.minecraft.water_bottle": "Water Bottle",
+  "item.supplementaries.sack": "Sack",
+  "item.hexgloop.fake_spellbook_for_rei": "Spellbook",
+  "tag.item.c.milks": "Milk",
+  "tag.item.forge.milk": "Milk",
+  "tag.item.forge.milks": "Milk",
+  "tag.item.c.wools": "Wool",
+  "tag.item.forge.wools": "Wool",
+  "tag.item.forge.nuggets/gold": "Gold Nuggets",
+}

@@ -1,0 +1,74 @@
+{
+  "patterns": [
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaweddwaa",
+      "id": "hexlink:spirit_extraction"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddawdaqqqa",
+      "id": "hexlink:spirit_transfer"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaeqqqqq",
+      "id": "hexlink:spirit_transfer_look"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaeqqqqqaw",
+      "id": "hexlink:spirit_self_transfer_look"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaeqq",
+      "id": "hexlink:spirit_transfer_count"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaeqqaw",
+      "id": "hexlink:spirit_self_transfer_count"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaweaqa",
+      "id": "hexlink:spirit_vortex"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaweqaeaq",
+      "id": "hexlink:spirit_manifestation"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaweqaeaqa",
+      "id": "hexlink:spirit_self_manifestation"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "aawddaweqqqqq",
+      "id": "hexlink:spirit_look"
+    },
+    {
+      "startdir": "NORTH_EAST",
+      "signature": "waaddaawwwddaaddwaweqqqqqwaeaeaeaeaeaqwwwewddaaddwwwaaddaaw",
+      "id": "hexlink:write_spell"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "aqwqqqwq",
+      "id": "hexlink:read_trinket"
+    },
+    {
+      "startdir": "EAST",
+      "signature": "deweeewe",
+      "id": "hexlink:write_trinket"
+    },
+    {
+      "startdir": "SOUTH_WEST",
+      "signature": "adaada",
+      "id": "hexlink:get_nbt"
+    }
+  ]
+}

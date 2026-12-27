@@ -1,0 +1,16 @@
+{
+    "replace": false,
+    "values":[
+        "hexgloop:casting_ring",
+        "hexgloop:carrot_staff",
+        "hexgloop:bone_staff",
+        "hexgloop:bee_staff",
+        "hexgloop:lovely_staff",
+        "hexgloop:quartz_staff",
+        "hexgloop:rod_staff",
+        "hexgloop:ice_staff",
+        "hexgloop:blaze_staff",
+        "hexgloop:pumpkin_staff",
+        "hexgloop:wither_staff"
+    ]
+}

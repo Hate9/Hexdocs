@@ -1,80 +1,64 @@
-name: "[Reusable] Build and push the web book"
+name: Build and deploy the web book
 
 on:
-  workflow_call:
-    inputs:
-      deploy-pages:
-        type: boolean
-        required: true
-      release:
-        type: boolean
-        required: true
-        description: Whether the book should be built in preparation for a release.
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  build-hexdoc:
+  build:
     runs-on: ubuntu-latest
     permissions:
       contents: read
       pages: read
-    outputs:
-      pages-url: ${{ steps.build.outputs.pages-url }}
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v6
+      - uses: astral-sh/setup-uv@v6
         with:
-          python-version-file: .python-version
-
-      - uses: astral-sh/setup-uv@v10.3.2
-        with:
-          activate-environment: true
           enable-cache: true
 
-      - name: Sync dependencies
-        run: uv sync --frozen --no-dev
+      - name: Install dependencies
+        run: uv sync --frozen
 
-      - id: build
-        uses: hexdoc-dev/actions/build@v1
+      # hexdoc renders block models with OpenGL, which needs a display
+      - name: Install xvfb
+        run: sudo apt-get update && sudo apt-get install -y xvfb
+
+      - id: pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Build the book
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          release: ${{ inputs.release }}
+          GITHUB_PAGES_URL: ${{ steps.pages.outputs.base_url || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+          HEXDOC_BRANCH: main
+        run: |
+          xvfb-run -a uv run hexdoc build
+          uv run hexdoc merge
 
-  deploy-pages:
-    needs: build-hexdoc
-    if: inputs.deploy-pages
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site/dst/docs
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    concurrency:
-      group: hexdoc-deploy-pages
-      cancel-in-progress: false
     permissions:
-      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version-file: .python-version
-
-      - uses: astral-sh/setup-uv@v10.3.2
-        with:
-          activate-environment: true
-          enable-cache: true
-
-      - name: Sync dependencies
-        run: uv sync --frozen --no-dev
-
-      - name: Merge new hexdoc build into existing book
-        uses: hexdoc-dev/actions/merge@v1
-        with:
-          release: ${{ inputs.release }}
-          site-url: ${{ needs.build-hexdoc.outputs.pages-url }}
-
-      # if you want to add extra things to your website (eg. Javadoc/Dokka), add it to _site/dst/docs here
-
-      - name: Deploy to Pages
-        uses: hexdoc-dev/actions/deploy-pages@v1
-        with:
-          merge: false
-          release: ${{ inputs.release }}
+      - id: deployment
+        uses: actions/deploy-pages@v4
